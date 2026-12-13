@@ -8,6 +8,25 @@ Desenvolvedor **Full Stack** com foco em **React, Next.js, Node.js e TypeScript*
 - 📫 Contacto: **marcelofaquim0@gmail.com** | **+55 (11) 99107-7171**
 - 😄 Pronouns: ele/dele.
 
+- ---
+
+### Projetos em Destaque
+
+- **Vessel** — Plataforma de reservas e hospedagens Full Stack com **Next.js, Node.js, Express, TypeScript, PostgreSQL, Prisma, Redis (lock de concorrência), BullMQ, Stripe Webhooks, Resend, Swagger e testes de carga com K6**.
+- **Routex** — Aplicativo mobile de navegação GPS com **React Native, TypeScript, Node.js e OpenRouteService**, com roteamento por perfil de veículo, navegação guiada por voz e histórico de viagens.
+- **Aurora Store** — E-commerce e painel administrativo com **Next.js, TypeScript, Tailwind CSS e Vercel**, com CRUD de produtos, carrinho reativo e foco em SEO/UX.
+- **Rick and Morty Web App** — Aplicação web com **React** e consumo de API externa (`github.com/marcelofaquim/azs-web-rickandmorty`).
+
+---
+
+### Competências & Ferramentas
+
+- **Front-end:** React, Next.js (App Router), TypeScript, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3, Redux / Context API
+- **Back-end & Dados:** Node.js, Express, Fastify, REST APIs, GraphQL, Swagger / OpenAPI, PostgreSQL, Prisma ORM, MongoDB, Redis, BullMQ
+- **Mobile, DevOps & Testes:** React Native, Expo, Docker, Docker Compose, Git / GitHub, GitHub Actions, Vitest, Supertest, K6, Vercel, Render, Figma
+
+---
+
 <div>
   <a href="https://github.com/marcelofaquim">
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcelofaquim&layout=compact&langs_count=16&theme=dark"/>  
