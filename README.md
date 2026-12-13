@@ -1,10 +1,11 @@
 ### Olá ! Eu sou o Marcelo Faquim
 
-- 🔭 Hoje eu estou procurando migrar para área da tecnologia;
-- 🌱 Estudante de desenvolvimento fullstack (node.js, react, typescript), Angular e linguagem C++;
-- 👨🏾‍🎓Formado em: Engenharia de software, Engenharia de Requisitos, Power Apps, Tecnico em informatica e Linguagem C;
-- 📚 Conhecimento em: Front-end (html, css, javascript, bootstrap, react, node.js);
-- 📫 Contate-me: marcelofaquim0@gmail.com;
+Desenvolvedor **Full Stack** com foco em **React, Next.js, Node.js e TypeScript**, com experiência prática na construção de aplicações web e mobile, APIs REST/GraphQL, filas assíncronas, modelagem de dados e automação com Docker e CI/CD.
+
+- 💼 Atualmente em transição de carreira para a área de tecnologia, unindo desenvolvimento de software a uma forte base em gestão operacional, logística e organização de processos.
+- 🛠️ Stack principal: **TypeScript, JavaScript (ES6+), React, Next.js, Tailwind CSS, Node.js, Express, Fastify, PostgreSQL, Prisma, MongoDB, Redis, BullMQ e Docker**.
+- 📱 Também desenvolvo aplicações mobile com **React Native e Expo**.
+- 📫 Contacto: **marcelofaquim0@gmail.com** | **+55 (11) 99107-7171**
 - 😄 Pronouns: ele/dele.
 
 <div>
